@@ -1,16 +1,38 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>かんたんアンケート</title>
   <style>
-    body { font-family: sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
-    label { display: block; margin-top: 16px; }
-    input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
-    button { margin-top: 20px; padding: 10px 24px; }
+    body {
+      font-family: sans-serif;
+      max-width: 480px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    label {
+      display: block;
+      margin-top: 16px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 24px;
+    }
   </style>
 </head>
+
 <body>
   <h1>かんたんアンケート</h1>
 
@@ -38,4 +60,5 @@
 
   <p><a href="read.php">みんなの回答を見る</a></p>
 </body>
+
 </html>

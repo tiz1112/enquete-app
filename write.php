@@ -16,13 +16,16 @@ file_put_contents('data.txt', $line, FILE_APPEND | LOCK_EX);
 ?>
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <title>送信完了</title>
 </head>
+
 <body>
   <h1>回答ありがとうございました！</h1>
   <p><a href="index.php">入力画面へ戻る</a></p>
   <p><a href="read.php">みんなの回答を見る</a></p>
 </body>
+
 </html>
